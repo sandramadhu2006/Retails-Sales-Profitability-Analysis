@@ -116,3 +116,12 @@ The project uses the Sample Superstore dataset to identify useful business insig
 
 The project demonstrates how retail sales data can be analysed using spreadsheet tools, SQL and Power BI to understand business performance and support data-driven decision-making.
 
+## 9. Project Files
+
+- [Excel Analysis Workbook](Retail_Sales_Profitability_Analysis.xlsx)
+- [SQL Analysis Queries](superstore_analysis.sql)
+- [Power BI Dashboard](Retail_Sales_Profitability_Analysis.pbix)
+
+## 10. Project Screenshots
+
+Screenshots of the Excel analysis and interactive Power BI dashboard are available in this repository.
