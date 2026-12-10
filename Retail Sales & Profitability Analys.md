@@ -118,7 +118,7 @@ The project demonstrates how retail sales data can be analysed using spreadsheet
 
 ## 9. Project Files
 
-- [Excel Analysis Workbook](<Sample Superstore - Retail Sales & Profitability Analysis.xlsx>)
+- [Excel Analysis Workbook](https://github.com/sandramadhu2006/Retails-Sales-Profitability-Analysis/blob/main/Sample%20Superstore-Retail%20Sales%20%26%20Profitability%20Analysis.xlsx)
 - [SQL Analysis Queries](superstore_analysis.sql)
 - [Power BI Dashboard](Retail_Sales_Profitability_Analysis.pbix)
 
